@@ -4,7 +4,7 @@
  * Description:       Embed Youtube videos without slowing down your site.
  * Requires at least: 5.8
  * Requires PHP:      7.0
- * Version:           1.0.1
+ * Version:           1.0.2
  * Author:            Phi Phan
  * Author URI:        https://boldblocks.net
  *

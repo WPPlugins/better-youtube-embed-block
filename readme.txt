@@ -3,8 +3,8 @@ Contributors:      mr2p
 Tags:              block, Gutenberg, youtube, embed, video
 Requires PHP:      7.0.0
 Requires at least: 5.8.0
-Tested up to:      6.3
-Stable tag:        1.0.1
+Tested up to:      6.4
+Stable tag:        1.0.2
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -12,7 +12,7 @@ Embed Youtube videos without slowing down your site.
 
 == Description ==
 
-The default embed block for youtube videos sucks. It slows down your site. The more videos on the page the more it slow. This single-block plugin fixes that.
+The default embed block for Youtube videos sucks. It slows down your site. The more videos on the page the more it slow. This single-block plugin fixes that.
 
 Why this block is better than the default one:
 
@@ -56,6 +56,12 @@ Anyone can use this plugin.
 == Screenshots ==
 
 == Changelog ==
+
+= 1.0.2 =
+*Release Date 11 August 2023*
+
+* DEV - Update to apiVersion 3
+* DEV - Change i18 texts for translation
 
 = 1.0.1 =
 *Release Date 21 April 2023*
