@@ -19,10 +19,17 @@
       "type": "string",
       "source": "html",
       "selector": "figcaption"
+    },
+    "aspectRatio": {
+      "type": "string",
+      "default": ""
     }
   },
   "supports": {
-    "align": true
+    "align": true,
+    "spacing": {
+      "margin": true
+    }
   },
   "textdomain": "better-youtube-embed-block",
   "editorScript": "file:./index.js",

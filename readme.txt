@@ -4,11 +4,11 @@ Tags:              block, Gutenberg, youtube, embed, video
 Requires PHP:      7.0.0
 Requires at least: 5.8.0
 Tested up to:      6.4
-Stable tag:        1.0.2
+Stable tag:        1.0.3
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
-Embed Youtube videos without slowing down your site.
+Embed YouTube videos without slowing down your site.
 
 == Description ==
 
@@ -47,7 +47,7 @@ The plugin is developed using @wordpress/create-block.
 
 = What problem does this plugin solve? =
 
-It provides a better solution to embed Youtube videos than the default one.
+It provides a better solution to embed YouTube videos than the default one.
 
 = Who needs this plugin? =
 
@@ -56,6 +56,12 @@ Anyone can use this plugin.
 == Screenshots ==
 
 == Changelog ==
+
+= 1.0.3 =
+*Release Date 05 January 2024*
+
+* Added - Custom aspect ratio
+* Added - Margin support feature
 
 = 1.0.2 =
 *Release Date 11 August 2023*
