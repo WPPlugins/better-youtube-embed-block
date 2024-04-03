@@ -23,6 +23,9 @@
     "aspectRatio": {
       "type": "string",
       "default": ""
+    },
+    "isMaxResThumbnail": {
+      "type": "boolean"
     }
   },
   "supports": {

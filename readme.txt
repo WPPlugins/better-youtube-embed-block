@@ -3,8 +3,8 @@ Contributors:      mr2p
 Tags:              block, Gutenberg, youtube, embed, video
 Requires PHP:      7.0.0
 Requires at least: 5.8.0
-Tested up to:      6.4
-Stable tag:        1.0.3
+Tested up to:      6.5
+Stable tag:        1.0.4
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -20,6 +20,33 @@ Why this block is better than the default one:
 * Automatically load the video title as the caption
 * The same UI as the default core/embed, and you can use the video title as the caption of the block with one click
 * It can be transformed from/to the core embed block.
+
+This plugin also provides a PHP API for developers to render a YouTube video URL as this block; or to automatically transform core/embed YouTube videos into this block.
+
+The simplest example is:
+
+        better_youtube_embed_block_render_block( ['url' => 'https://youtu.be/paSXmpHU9K4'] );
+
+The example with all the parameters is:
+
+        better_youtube_embed_block_render_block(
+          [
+            'url'               => 'https://youtu.be/paSXmpHU9K4',
+            'aspectRatio'       => '16/9',
+            'isMaxResThumbnail' => false,
+            'caption'           => 'My awesome video',
+            'echo'              => false,
+          ]
+        );
+
+To automatically transform all core/embed YouTube videos on your site to this block, you need to put the following code into your wp-config.php or in your theme, plugin:
+
+        define('BYEB_SPEED_UP_YOUTUBE_VIDEOS', true);
+
+or
+
+        add_filter( 'byeb_speed_up_youtube_videos', '__return_true' );
+
 
 Please check out this [page](https://contentblocksbuilder.com/video-tutorials/?utm_source=wp.org&utm_campaign=readme&utm_medium=link&utm_content=BYEB) to see how fast it helps. The page contains around 30 embedded Youtube videos but they don't slow down the page.
 
@@ -56,6 +83,13 @@ Anyone can use this plugin.
 == Screenshots ==
 
 == Changelog ==
+
+= 1.0.4 =
+*Release Date 23 February 2024*
+
+* Added - Add a PHP API for developers to render a YouTube video URL as this block
+* Added - A new option to load high-resolution image
+* Added - Add the ability to render all core/embed for YouTube videos as this block
 
 = 1.0.3 =
 *Release Date 05 January 2024*
