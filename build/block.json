@@ -2,9 +2,9 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "boldblocks/youtube-block",
-  "title": "Better Youtube Video Block",
+  "title": "YouTube Block - A better way to embed YouTube videos and speed up your site",
   "category": "media",
-  "description": "Embed Youtube video without slowing down your site.",
+  "description": "Embed YouTube videos without slowing down your site.",
   "keywords": [
     "youtube",
     "video",
@@ -13,25 +13,36 @@
   ],
   "attributes": {
     "url": {
-      "type": "string"
+      "type": "string",
+      "__experimentalRole": "content"
     },
     "caption": {
       "type": "string",
       "source": "html",
-      "selector": "figcaption"
+      "selector": "figcaption",
+      "__experimentalRole": "content"
     },
     "aspectRatio": {
       "type": "string",
-      "default": ""
+      "default": "",
+      "__experimentalRole": "content"
     },
     "isMaxResThumbnail": {
-      "type": "boolean"
+      "type": "boolean",
+      "__experimentalRole": "content"
+    },
+    "customThumbnail": {
+      "type": "string",
+      "__experimentalRole": "content"
     }
   },
   "supports": {
     "align": true,
     "spacing": {
       "margin": true
+    },
+    "interactivity": {
+      "clientNavigation": true
     }
   },
   "textdomain": "better-youtube-embed-block",

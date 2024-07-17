@@ -1,10 +1,10 @@
 <?php
 /**
- * Plugin Name:       Better Youtube Embed Block
- * Description:       Embed Youtube videos without slowing down your site.
- * Requires at least: 5.8
+ * Plugin Name:       YouTube Block
+ * Description:       Embed YouTube videos without slowing down your site.
+ * Requires at least: 6.0
  * Requires PHP:      7.0
- * Version:           1.0.4
+ * Version:           1.0.5
  * Author:            Phi Phan
  * Author URI:        https://boldblocks.net
  *
@@ -45,6 +45,7 @@ function better_youtube_embed_block_render_block( $args ) {
 			'caption'           => '',
 			'isMaxResThumbnail' => false,
 			'aspectRatio'       => '',
+			'customThumbnail'   => '',
 			'echo'              => false,
 		]
 	);
@@ -59,10 +60,11 @@ function better_youtube_embed_block_render_block( $args ) {
 	}
 
 	if ( $video_id ) {
-		$image_name   = $args['isMaxResThumbnail'] ? 'maxresdefault' : 'hqdefault';
-		$caption      = $args['caption'] ? '<figcaption class="yb-caption">' . $args['caption'] . '</figcaption>' : '';
-		$aspect_ratio = $args['aspectRatio'];
-		$style        = '';
+		$image_name    = $args['isMaxResThumbnail'] ? 'maxresdefault' : 'hqdefault';
+		$caption       = $args['caption'] ? '<figcaption class="yb-caption">' . $args['caption'] . '</figcaption>' : '';
+		$aspect_ratio  = $args['aspectRatio'];
+		$thumbnail_url = $args['customThumbnail'] ? $args['customThumbnail'] : 'https://img.youtube.com/vi/' . $video_id . '/' . $image_name . '.jpg';
+		$style         = '';
 		if ( $aspect_ratio ) {
 			if ( preg_match( '/(\d+)(\/(\d+))*/', $aspect_ratio, $aspect_ratio_matches ) ) {
 				$w = absint( $aspect_ratio_matches[1] );
@@ -80,7 +82,7 @@ function better_youtube_embed_block_render_block( $args ) {
 				}
 			}
 		}
-		$output = '<figure class="wp-block-boldblocks-youtube-block"' . $style . '><div id="yb-video-' . $video_id . '" class="yb-player" data-video-id="' . $video_id . '" data-title="Play" style="background-image:url(https://img.youtube.com/vi/' . $video_id . '/' . $image_name . '.jpg)"><button type="button" class="yb-btn-play"><span class="visually-hidden">Play</span></button></div>' . $caption . '</figure>';
+		$output = '<figure class="wp-block-boldblocks-youtube-block"' . $style . '><div id="yb-video-' . $video_id . '" class="yb-player" data-video-id="' . $video_id . '" data-title="Play" style="background-image:url(' . $thumbnail_url . ')"><button type="button" class="yb-btn-play"><span class="visually-hidden">Play</span></button></div>' . $caption . '</figure>';
 
 		$block_instance = [
 			'blockName'    => 'boldblocks/youtube-block',

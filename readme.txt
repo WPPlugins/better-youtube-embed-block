@@ -1,10 +1,10 @@
-=== Better Youtube Embed Block ===
+=== YouTube Block - A better way to embed YouTube videos and speed up your site ===
 Contributors:      mr2p
 Tags:              block, Gutenberg, youtube, embed, video
 Requires PHP:      7.0.0
-Requires at least: 5.8.0
-Tested up to:      6.5
-Stable tag:        1.0.4
+Requires at least: 6.0
+Tested up to:      6.6
+Stable tag:        1.0.5
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -17,9 +17,12 @@ The default embed block for Youtube videos sucks. It slows down your site. The m
 Why this block is better than the default one:
 
 * Instead of loading the entire iframe, only the video thumbnail is loaded, resulting in significant performance improvements
+* Ability to use a custom image as the video thumbnail
+* Ability to set a custom aspect ratio value for the video
 * Automatically load the video title as the caption
 * The same UI as the default core/embed, and you can use the video title as the caption of the block with one click
 * It can be transformed from/to the core embed block.
+* Automatically convert all default core embed YouTube blocks to this block with one line of code.
 
 This plugin also provides a PHP API for developers to render a YouTube video URL as this block; or to automatically transform core/embed YouTube videos into this block.
 
@@ -35,6 +38,7 @@ The example with all the parameters is:
             'aspectRatio'       => '16/9',
             'isMaxResThumbnail' => false,
             'caption'           => 'My awesome video',
+            'customThumbnail'   => 'https://example.com/bg.jpg',
             'echo'              => false,
           ]
         );
@@ -84,31 +88,39 @@ Anyone can use this plugin.
 
 == Changelog ==
 
+= 1.0.5 =
+*Release Date - 15 June 2024*
+
+* Added   - Support custom thumbnail for videos
+* Added   - Allow editing media settings in the contentOnly mode
+* Updated - Change the 'Requires at least' to 6.0
+* Added   - Support clientNavigation interactivity
+
 = 1.0.4 =
-*Release Date 23 February 2024*
+*Release Date - 23 February 2024*
 
 * Added - Add a PHP API for developers to render a YouTube video URL as this block
 * Added - A new option to load high-resolution image
 * Added - Add the ability to render all core/embed for YouTube videos as this block
 
 = 1.0.3 =
-*Release Date 05 January 2024*
+*Release Date - 05 January 2024*
 
 * Added - Custom aspect ratio
 * Added - Margin support feature
 
 = 1.0.2 =
-*Release Date 11 August 2023*
+*Release Date - 11 August 2023*
 
 * DEV - Update to apiVersion 3
 * DEV - Change i18 texts for translation
 
 = 1.0.1 =
-*Release Date 21 April 2023*
+*Release Date - 21 April 2023*
 
 * DEV - Add keywords to the block
 
 = 1.0.0 =
-* Release Date 23 November 2022*
+* Release Date - 23 November 2022*
 
 
