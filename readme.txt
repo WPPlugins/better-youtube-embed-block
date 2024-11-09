@@ -4,7 +4,7 @@ Tags:              block, Gutenberg, youtube, embed, video
 Requires PHP:      7.0.0
 Requires at least: 6.3
 Tested up to:      6.7
-Stable tag:        1.1.0
+Stable tag:        1.1.1
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 Donate link:       https://boldblocks.net/?utm_source=wp.org&utm_campaign=readme&utm_medium=link&utm_content=BYEB+Donate
@@ -13,7 +13,7 @@ Embed YouTube videos without slowing down your site. Easily embed one or multipl
 
 == Description ==
 
-The default embed block for Youtube videos sucks. It slows down your site. The more videos on the page the more it slow. This single-block plugin fixes that.
+The default embed block for YouTube videos sucks. It slows down your site. The more videos on the page the more it slow. This single-block plugin fixes that.
 
 Why this block is better than the default one:
 
@@ -60,7 +60,7 @@ On iOS, browsers like Safari and Chrome require two clicks to play videos. If yo
 
         define('BYEB_FORCE_IFRAME_ON_UNSUPPORTED_BROWSERS', true);
 
-Please check out this [page](https://contentblocksbuilder.com/video-tutorials/?utm_source=wp.org&utm_campaign=readme&utm_medium=link&utm_content=BYEB) to see how fast it helps. The page contains around 30 embedded Youtube videos but they don't slow down the page.
+Please check out this [page](https://contentblocksbuilder.com/video-tutorials/?utm_source=wp.org&utm_campaign=readme&utm_medium=link&utm_content=BYEB) to see how fast it helps. The page contains around 30 embedded YouTube videos but they don't slow down the page.
 
 If this plugin is useful for you, please do a quick review and [rate it](https://wordpress.org/support/plugin/better-youtube-embed-block/reviews/#new-post) on WordPress.org to help us spread the word. I would very much appreciate it.
 
@@ -99,6 +99,11 @@ Anyone can use this plugin.
 2. Block settings
 
 == Changelog ==
+
+= 1.1.0 =
+*Release Date - 09 November 2024*
+
+* Fixed - a CSS conflict between the play button and button styles in some themes
 
 = 1.1.0 =
 *Release Date - 23 August 2024*
