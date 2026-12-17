@@ -1,10 +1,10 @@
 === Embed YouTube Block - Fast Loading Videos, Shorts & Playlists ===
 Contributors:      mr2p
 Tags:              block, Gutenberg, youtube, embed, video
-Requires PHP:      7.0
+Requires PHP:      8.0
 Requires at least: 6.9
 Tested up to:      7.2
-Stable tag:        1.1.7
+Stable tag:        1.1.8
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 Donate link:       https://boldblocks.net/?utm_source=wp.org&utm_campaign=readme&utm_medium=link&utm_content=BYEB+Donate
@@ -101,6 +101,15 @@ Anyone can use this plugin.
 2. Block settings
 
 == Changelog ==
+
+= 1.1.8 =
+*Release Date - 17 December 2026*
+
+* Added    - The public render API applies the render filters and enqueues the view script by default
+* Fixed    - Edge cases no longer blank or break blocks: an empty URL binding keeps the saved markup, a null settings attribute no longer crashes the editor or save, and video/playlist IDs are validated before they reach the player URL
+* Fixed    - The editor now matches the front end: aspect-ratio CSS, overlay text, and caption formats no longer drift between them
+* Fixed    - The oEmbed caption request URL-encodes the video URL and no longer reports unhandled errors on network failures
+* Improved - More robust click-to-play: autoplay in the forced-iframe flow, query loops rendered after page load, malformed params no longer break playback, a visible keyboard focus indicator, and no empty figcaption for whitespace-only captions
 
 = 1.1.7 =
 *Release Date - 23 September 2026*
